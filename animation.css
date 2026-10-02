@@ -1,0 +1,25 @@
+/* Hero Image Box & Dynamic Glow Styling */
+/* Hero Image Wrapper */
+.hero-img-wrapper {
+  display: inline-block;
+  padding: 20px;
+}
+
+/* Background Glowing SVG Blob Styling */
+.hero-svg-bg {
+  width: 130%;
+  height: 130%;
+  z-index: 0;
+  filter: blur(25px); /* Soft Glowing Aura */
+  pointer-events: none;
+}
+
+/* Ensure Avatar image stays above the SVG */
+.hero-img-container {
+  z-index: 2;
+}
+
+.hero-img-container img {
+  border: 2px solid rgba(0, 230, 153, 0.4);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}

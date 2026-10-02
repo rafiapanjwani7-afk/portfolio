@@ -1,0 +1,1314 @@
+/* =========================================================
+   RAFIA SAMIULLAH — PORTFOLIO STYLES
+   Theme: Premium Dark + Neon Green
+   Framework: Bootstrap 5
+   ========================================================= */
+
+/* =========================================================
+   1. ROOT VARIABLES
+   ========================================================= */
+
+:root {
+    --bg-dark: #080d18;
+    --bg-secondary: #0b1220;
+    --card-bg: #0f172a;
+    --card-hover: #131e31;
+
+    --neon-green: #00e699;
+    --neon-hover: #00c982;
+    --neon-soft: rgba(0, 230, 153, 0.12);
+    --neon-border: rgba(0, 230, 153, 0.28);
+    --neon-glow: rgba(0, 230, 153, 0.22);
+
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+
+    --border-dark: rgba(255, 255, 255, 0.08);
+    --border-light: #dbe3ec;
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 18px;
+
+    --transition: 0.3s ease;
+}
+
+/* =========================================================
+   2. GLOBAL
+   ========================================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--bg-dark);
+    color: var(--text-primary);
+    font-family:
+        "Segoe UI",
+        Tahoma,
+        Geneva,
+        Verdana,
+        sans-serif;
+    overflow-x: hidden;
+}
+
+body.bg-dark-theme {
+    background: var(--bg-dark);
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+::selection {
+    background: var(--neon-green);
+    color: #06120e;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Better focus accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--neon-green);
+    outline-offset: 3px;
+}
+
+/* =========================================================
+   3. TYPOGRAPHY
+   ========================================================= */
+
+.text-success-neon {
+    color: var(--neon-green) !important;
+}
+
+.text-neon {
+    color: var(--neon-green) !important;
+}
+
+.text-secondary {
+    color: var(--text-secondary) !important;
+}
+
+.leading-relaxed {
+    line-height: 1.75;
+}
+
+/* =========================================================
+   4. NAVBAR
+   ========================================================= */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+
+    background: rgba(8, 13, 24, 0.92) !important;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    border-bottom: 1px solid var(--border-dark) !important;
+
+    transition:
+        background-color var(--transition),
+        border-color var(--transition),
+        box-shadow var(--transition);
+}
+
+.navbar-brand {
+    color: var(--text-primary) !important;
+}
+
+.navbar-brand:hover {
+    color: var(--text-primary) !important;
+}
+
+/* Logo badge */
+
+.logo-badge {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: var(--neon-soft);
+    border: 1px solid var(--neon-green);
+
+    color: var(--neon-green);
+
+    font-size: 1.2rem;
+    font-weight: 800;
+
+    box-shadow: 0 0 18px rgba(0, 230, 153, 0.18);
+
+    transition:
+        transform var(--transition),
+        background var(--transition),
+        box-shadow var(--transition);
+}
+
+.navbar-brand:hover .logo-badge {
+    transform: translateY(-2px);
+    background: var(--neon-green);
+    color: #07110d;
+    box-shadow: 0 0 22px rgba(0, 230, 153, 0.4);
+}
+
+.brand-title {
+    color: var(--text-primary);
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0.3px;
+}
+
+.brand-subtitle {
+    margin-top: 4px;
+
+    color: var(--neon-green);
+
+    font-size: 0.52rem;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+/* Navbar links */
+
+.navbar-nav .nav-link {
+    position: relative;
+
+    color: #cbd5e1 !important;
+
+    font-size: 0.92rem;
+    font-weight: 500;
+
+    padding: 0.5rem 0.2rem !important;
+
+    transition:
+        color var(--transition),
+        transform var(--transition);
+}
+
+.navbar-nav .nav-link::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+    width: 0;
+    height: 2px;
+
+    background: var(--neon-green);
+    border-radius: 20px;
+
+    transition: width var(--transition);
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--neon-green) !important;
+}
+
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+    width: 100%;
+}
+
+.navbar-nav .nav-link.active {
+    color: var(--neon-green) !important;
+}
+
+/* Theme toggle */
+
+#themeToggleBtn {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    color: var(--text-secondary) !important;
+
+    transition:
+        color var(--transition),
+        background var(--transition),
+        transform var(--transition);
+}
+
+#themeToggleBtn:hover {
+    color: var(--neon-green) !important;
+    background: var(--neon-soft);
+    transform: translateY(-2px);
+}
+
+/* =========================================================
+   5. BUTTONS
+   ========================================================= */
+
+.btn-neon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--neon-green);
+    color: #06120e !important;
+
+    border: 1px solid var(--neon-green);
+
+    border-radius: 9px;
+
+    font-weight: 700;
+    letter-spacing: 0.3px;
+
+    transition:
+        transform var(--transition),
+        background-color var(--transition),
+        box-shadow var(--transition);
+}
+
+.btn-neon:hover {
+    background: var(--neon-hover);
+    color: #06120e !important;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 24px rgba(0, 230, 153, 0.22);
+}
+
+.btn-outline-neon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    color: var(--neon-green) !important;
+
+    border: 1px solid var(--neon-green);
+
+    border-radius: 9px;
+
+    font-weight: 600;
+
+    transition:
+        background-color var(--transition),
+        color var(--transition),
+        transform var(--transition),
+        box-shadow var(--transition);
+}
+
+.btn-outline-neon:hover {
+    background: var(--neon-green);
+    color: #06120e !important;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 8px 20px rgba(0, 230, 153, 0.18);
+}
+
+/* =========================================================
+   6. BADGES
+   ========================================================= */
+
+.badge-neon {
+    display: inline-flex;
+    align-items: center;
+
+    background: var(--neon-soft);
+
+    color: var(--neon-green);
+
+    border: 1px solid var(--neon-border);
+
+    border-radius: 999px;
+
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+/* =========================================================
+   7. HERO SECTION
+   ========================================================= */
+
+#home {
+    position: relative;
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            circle at 80% 45%,
+            rgba(0, 230, 153, 0.06),
+            transparent 28%
+        ),
+        var(--bg-dark);
+}
+
+#home h1 {
+    line-height: 1.12;
+    letter-spacing: -1px;
+}
+
+#home h3 {
+    color: var(--text-secondary) !important;
+}
+
+#home p {
+    max-width: 650px;
+    line-height: 1.75;
+}
+
+/* Hero image */
+
+.hero-img-circle {
+    width: 320px;
+    height: 320px;
+
+    object-fit: cover;
+
+    border-radius: 50% !important;
+
+    border: 3px solid var(--neon-green) !important;
+
+    background: var(--card-bg);
+
+    box-shadow:
+        0 0 0 8px rgba(0, 230, 153, 0.04),
+        0 0 40px rgba(0, 230, 153, 0.18);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.hero-img-circle:hover {
+    transform: scale(1.03);
+
+    box-shadow:
+        0 0 0 8px rgba(0, 230, 153, 0.06),
+        0 0 55px rgba(0, 230, 153, 0.28);
+}
+
+/* =========================================================
+   8. SOCIAL BUTTONS
+   ========================================================= */
+
+.hero-social-btn {
+    width: 42px;
+    height: 42px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.04);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    color: var(--neon-green) !important;
+
+    font-size: 1.1rem;
+
+    transition:
+        transform var(--transition),
+        background-color var(--transition),
+        border-color var(--transition),
+        box-shadow var(--transition);
+}
+
+.hero-social-btn i {
+    color: var(--neon-green) !important;
+    transition: color var(--transition);
+}
+
+.hero-social-btn:hover {
+    background: var(--neon-green) !important;
+    border-color: var(--neon-green) !important;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 22px rgba(0, 230, 153, 0.25);
+}
+
+.hero-social-btn:hover i {
+    color: #06120e !important;
+}
+
+/* =========================================================
+   9. SECTION HEADINGS
+   ========================================================= */
+
+section h2 {
+    letter-spacing: -0.5px;
+}
+
+section > .container > .text-center,
+section.container > .text-center {
+    margin-bottom: 3rem;
+}
+
+/* =========================================================
+   10. CARDS
+   ========================================================= */
+
+.bg-slate-card {
+    background: var(--card-bg) !important;
+}
+
+.project-card,
+.cert-card {
+    border: 1px solid var(--border-dark) !important;
+
+    border-radius: var(--radius-lg);
+
+    overflow: hidden;
+
+    transition:
+        transform var(--transition),
+        border-color var(--transition),
+        box-shadow var(--transition),
+        background-color var(--transition);
+}
+
+.project-card:hover,
+.cert-card:hover {
+    transform: translateY(-7px);
+
+    border-color: var(--neon-border) !important;
+
+    background: var(--card-hover) !important;
+
+    box-shadow:
+        0 18px 40px rgba(0, 0, 0, 0.28),
+        0 0 25px rgba(0, 230, 153, 0.06);
+}
+
+/* =========================================================
+   11. ABOUT
+   ========================================================= */
+
+.about-img-circle {
+    width: 300px;
+    height: 300px;
+
+    object-fit: cover;
+
+    border-radius: 50% !important;
+
+    border: 3px solid var(--neon-green) !important;
+
+    box-shadow:
+        0 0 0 8px rgba(0, 230, 153, 0.04),
+        0 0 35px rgba(0, 230, 153, 0.16);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.about-img-circle:hover {
+    transform: scale(1.03);
+
+    box-shadow:
+        0 0 0 8px rgba(0, 230, 153, 0.06),
+        0 0 45px rgba(0, 230, 153, 0.25);
+}
+
+/* =========================================================
+   12. SKILLS
+   ========================================================= */
+
+.skill-item {
+    margin-bottom: 1.5rem;
+}
+
+.custom-progress-bar {
+    height: 8px;
+
+    overflow: hidden;
+
+    background: #1a2638;
+
+    border-radius: 999px;
+}
+
+.custom-progress-bar .progress-bar {
+    background: linear-gradient(
+        90deg,
+        #00c982,
+        var(--neon-green)
+    ) !important;
+
+    border-radius: 999px;
+
+    box-shadow:
+        0 0 10px rgba(0, 230, 153, 0.22);
+}
+
+/* Radial progress */
+
+.radial-progress {
+    position: relative;
+
+    width: 88px;
+    height: 88px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto;
+
+    border-radius: 50%;
+
+    background:
+        conic-gradient(
+            var(--neon-green)
+                calc(var(--percent) * 1%),
+            #1a2638 0
+        );
+}
+
+.radial-progress::before {
+    content: "";
+
+    position: absolute;
+
+    width: 72px;
+    height: 72px;
+
+    border-radius: 50%;
+
+    background: var(--card-bg);
+}
+
+.radial-progress span {
+    position: relative;
+    z-index: 1;
+
+    color: var(--text-primary);
+}
+
+/* =========================================================
+   13. PROJECT VIDEOS
+   ========================================================= */
+
+.project-video,
+.project-card-img {
+    width: 100%;
+    height: 205px;
+
+    display: block;
+
+    object-fit: cover;
+
+    background: #050a12;
+
+    border-bottom: 1px solid var(--border-dark);
+
+    transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-video,
+.project-card:hover .project-card-img {
+    transform: scale(1.025);
+}
+
+.project-card .card-body {
+    min-height: 270px;
+}
+
+.project-card .card-title {
+    line-height: 1.35;
+}
+
+.project-card .card-text {
+    line-height: 1.65;
+}
+
+/* =========================================================
+   14. CERTIFICATES
+   ========================================================= */
+
+.cert-card {
+    min-height: 280px;
+}
+
+.cert-card .card-title {
+    line-height: 1.35;
+}
+
+/* =========================================================
+   15. CONTACT
+   ========================================================= */
+
+.contact-info-wrapper,
+.contact-form-wrapper {
+    background: rgba(255, 255, 255, 0.025);
+
+    border: 1px solid var(--border-dark);
+
+    border-radius: var(--radius-lg);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    transition:
+        border-color var(--transition),
+        box-shadow var(--transition);
+}
+
+.contact-info-wrapper:hover,
+.contact-form-wrapper:hover {
+    border-color: var(--neon-border);
+
+    box-shadow:
+        0 18px 40px rgba(0, 0, 0, 0.22);
+}
+
+.contact-icon-box {
+    width: 46px;
+    height: 46px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--neon-soft);
+
+    border: 1px solid var(--neon-border);
+
+    color: var(--neon-green);
+
+    font-size: 1.05rem;
+}
+
+.custom-input {
+    width: 100%;
+
+    background: rgba(255, 255, 255, 0.035) !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+
+    color: #ffffff !important;
+
+    border-radius: 10px;
+
+    padding: 12px 15px;
+
+    font-size: 0.95rem;
+
+    transition:
+        border-color var(--transition),
+        box-shadow var(--transition),
+        background-color var(--transition);
+}
+
+.custom-input:focus {
+    background: rgba(255, 255, 255, 0.05) !important;
+
+    border-color: var(--neon-green) !important;
+
+    box-shadow:
+        0 0 0 3px rgba(0, 230, 153, 0.08),
+        0 0 18px rgba(0, 230, 153, 0.1) !important;
+
+    color: #ffffff !important;
+}
+
+.custom-input::placeholder {
+    color: #64748b !important;
+    opacity: 1;
+}
+
+/* =========================================================
+   16. FOOTER
+   ========================================================= */
+
+.portfolio-footer {
+    background: #070c16;
+
+    border-top: 1px solid var(--border-dark);
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: var(--text-secondary);
+
+    transition:
+        color var(--transition),
+        padding-left var(--transition);
+}
+
+.footer-links a:hover {
+    color: var(--neon-green);
+
+    padding-left: 4px;
+}
+
+.service-list li {
+    line-height: 1.5;
+}
+
+/* =========================================================
+   17. GENERAL SOCIAL / PROFILE BUTTONS
+   ========================================================= */
+
+.social-box,
+.social-icon-btn,
+.social-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    text-decoration: none;
+
+    transition:
+        transform var(--transition),
+        background-color var(--transition),
+        border-color var(--transition),
+        box-shadow var(--transition);
+}
+
+.social-box {
+    width: 42px;
+    height: 42px;
+
+    background: rgba(255, 255, 255, 0.04);
+
+    border: 1px solid var(--border-dark);
+
+    border-radius: 9px;
+
+    color: var(--text-primary);
+}
+
+.social-box:hover {
+    color: var(--neon-green);
+
+    border-color: var(--neon-green);
+
+    transform: translateY(-3px);
+}
+
+.profile-links {
+    margin-top: 10px;
+}
+
+.profile-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 7px 12px;
+
+    border-radius: 8px;
+
+    color: var(--text-secondary) !important;
+
+    border: 1px solid transparent;
+
+    transition:
+        color var(--transition),
+        background-color var(--transition),
+        border-color var(--transition),
+        transform var(--transition);
+}
+
+.profile-link i {
+    color: var(--neon-green);
+
+    transition: transform var(--transition);
+}
+
+.profile-link:hover {
+    color: var(--neon-green) !important;
+
+    background: var(--neon-soft);
+
+    border-color: var(--neon-border);
+
+    transform: translateY(-2px);
+}
+
+.profile-link:hover i {
+    transform: scale(1.08);
+}
+
+/* =========================================================
+   18. FREELANCE STATUS
+   ========================================================= */
+
+.freelance-badge {
+    background: rgba(0, 230, 153, 0.04);
+
+    border: 1px solid var(--neon-border);
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+
+    display: inline-block;
+
+    border-radius: 50%;
+
+    background: var(--neon-green);
+
+    box-shadow: 0 0 8px var(--neon-green);
+
+    animation: pulse-green 2s infinite;
+}
+
+.extra-small {
+    font-size: 0.82rem;
+    line-height: 1.4;
+}
+
+@keyframes pulse-green {
+    0% {
+        transform: scale(0.95);
+        box-shadow: 0 0 0 0 rgba(0, 230, 153, 0.6);
+    }
+
+    70% {
+        transform: scale(1);
+        box-shadow: 0 0 0 6px rgba(0, 230, 153, 0);
+    }
+
+    100% {
+        transform: scale(0.95);
+        box-shadow: 0 0 0 0 rgba(0, 230, 153, 0);
+    }
+}
+
+/* =========================================================
+   19. LIGHT MODE
+   ========================================================= */
+
+body.light-mode {
+    --bg-dark: #f7f9fc;
+    --bg-secondary: #ffffff;
+    --card-bg: #ffffff;
+    --card-hover: #ffffff;
+
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+
+    --border-dark: rgba(15, 23, 42, 0.1);
+    --border-light: #dbe3ec;
+
+    background: #f7f9fc !important;
+    color: #0f172a !important;
+}
+
+/* Navbar */
+
+body.light-mode .navbar {
+    background: rgba(255, 255, 255, 0.94) !important;
+
+    border-bottom-color: rgba(15, 23, 42, 0.08) !important;
+
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+}
+
+body.light-mode .navbar-nav .nav-link {
+    color: #475569 !important;
+}
+
+body.light-mode .navbar-nav .nav-link:hover,
+body.light-mode .navbar-nav .nav-link.active {
+    color: #0d9488 !important;
+}
+
+body.light-mode .brand-title {
+    color: #0f172a;
+}
+
+/* Hero */
+
+body.light-mode #home {
+    background:
+        radial-gradient(
+            circle at 80% 45%,
+            rgba(13, 148, 136, 0.08),
+            transparent 28%
+        ),
+        #f7f9fc;
+}
+
+body.light-mode #home h1,
+body.light-mode #home h2,
+body.light-mode #home h3,
+body.light-mode #home h4,
+body.light-mode #home h5 {
+    color: #0f172a !important;
+}
+
+/* Cards */
+
+body.light-mode .bg-slate-card,
+body.light-mode .project-card,
+body.light-mode .cert-card {
+    background: #ffffff !important;
+
+    border-color: #e2e8f0 !important;
+}
+
+body.light-mode .project-card:hover,
+body.light-mode .cert-card:hover {
+    background: #ffffff !important;
+
+    border-color: rgba(13, 148, 136, 0.35) !important;
+
+    box-shadow:
+        0 16px 35px rgba(15, 23, 42, 0.08);
+}
+
+/* Text */
+
+body.light-mode .text-white,
+body.light-mode .text-light {
+    color: #0f172a !important;
+}
+
+body.light-mode .text-secondary {
+    color: #475569 !important;
+}
+
+/* Social */
+
+body.light-mode .hero-social-btn {
+    background: #eef2f6;
+
+    border-color: #dbe3ec;
+}
+
+body.light-mode .hero-social-btn i {
+    color: #0d9488 !important;
+}
+
+body.light-mode .hero-social-btn:hover {
+    background: #0d9488 !important;
+    border-color: #0d9488 !important;
+}
+
+body.light-mode .hero-social-btn:hover i {
+    color: #ffffff !important;
+}
+
+/* Contact */
+
+body.light-mode .contact-info-wrapper,
+body.light-mode .contact-form-wrapper {
+    background: #ffffff;
+
+    border-color: #e2e8f0;
+
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.04);
+}
+
+body.light-mode .custom-input {
+    background: #f8fafc !important;
+
+    border-color: #cbd5e1 !important;
+
+    color: #0f172a !important;
+}
+
+body.light-mode .custom-input:focus {
+    background: #ffffff !important;
+
+    border-color: #0d9488 !important;
+
+    color: #0f172a !important;
+
+    box-shadow:
+        0 0 0 3px rgba(13, 148, 136, 0.08) !important;
+}
+
+body.light-mode .custom-input::placeholder {
+    color: #64748b !important;
+}
+
+/* Radial progress */
+
+body.light-mode .radial-progress {
+    background:
+        conic-gradient(
+            #0d9488 calc(var(--percent) * 1%),
+            #e2e8f0 0
+        );
+}
+/* Project Media - Same Size */
+.project-video,
+.project-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Image Hover Effect */
+.project-image {
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.project-card {
+    overflow: hidden;
+}
+
+.project-card:hover .project-image {
+    transform: scale(1.05);
+    filter: brightness(1.08);
+}
+
+
+body.light-mode .radial-progress::before {
+    background: #ffffff;
+}
+
+/* Footer */
+
+body.light-mode .portfolio-footer {
+    background: #ffffff;
+
+    border-top-color: #e2e8f0;
+}
+
+/* =========================================================
+   20. RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        padding: 1rem 0;
+    }
+
+    .navbar-nav {
+        gap: 0.2rem !important;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 0.65rem 0 !important;
+    }
+
+    #home {
+        padding-top: 110px;
+        padding-bottom: 70px;
+    }
+}
+
+@media (max-width: 768px) {
+    section {
+        scroll-margin-top: 75px;
+    }
+
+    #home h1 {
+        font-size: 2.6rem;
+    }
+
+    .hero-img-circle {
+        width: 240px;
+        height: 240px;
+        margin-top: 1rem;
+    }
+
+    .about-img-circle {
+        width: 230px;
+        height: 230px;
+    }
+
+    .project-video,
+    .project-card-img {
+        height: 190px;
+    }
+}
+
+@media (max-width: 576px) {
+    #home {
+        padding-top: 100px;
+    }
+
+    #home h1 {
+        font-size: 2.15rem;
+        letter-spacing: -0.5px;
+    }
+
+    #home h3 {
+        font-size: 1.35rem;
+    }
+
+    #home p {
+        font-size: 1rem !important;
+    }
+
+    .hero-img-circle {
+        width: 210px;
+        height: 210px;
+    }
+
+    .about-img-circle {
+        width: 205px;
+        height: 205px;
+    }
+
+    .hero-social-btn {
+        width: 40px;
+        height: 40px;
+    }
+
+    .project-video,
+    .project-card-img {
+        height: 180px;
+    }
+
+    .contact-info-wrapper,
+    .contact-form-wrapper {
+        padding: 1.4rem !important;
+    }
+
+    .profile-links {
+        justify-content: center;
+    }
+
+    .profile-link {
+        font-size: 0.88rem;
+        padding: 6px 9px;
+    }
+}
+/* Profile Image - Rounded Rectangle */
+.hero-img-circle,
+.about-img-circle {
+    width: 320px;
+    height: 380px;
+    object-fit: cover;
+
+    border-radius: 20px !important;
+    border: 2px solid rgba(0, 230, 153, 0.35) !important;
+
+    box-shadow: 0 0 20px rgba(0, 230, 153, 0.15);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+/* Hover */
+.hero-img-circle:hover,
+.about-img-circle:hover {
+    transform: scale(1.03) !important;
+    border-color: var(--neon-green) !important;
+    box-shadow: 0 0 30px rgba(0, 230, 153, 0.35);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .hero-img-circle,
+    .about-img-circle {
+        width: 250px;
+        height: 300px;
+        border-radius: 18px !important;
+    }
+}
+.profile-img-wrapper img,
+.hero-img-container img {
+    border: 2px solid rgba(0, 230, 153, 0.35);
+    border-radius: 20px !important;
+    box-shadow: 0 0 20px rgba(0, 230, 153, 0.15);
+}
+.profile-img-wrapper img, 
+.hero-img-container img {
+    border: 3px solid #00e699;
+}
+.hero-img-circle,
+.hero-img-container {
+    animation: none !important;
+}
+/* Hero Image Styling */
+.hero-img-container img {
+    width: 350px;              /* Apni zarurat ke mutabik set karein */
+    height: 350px;             /* Width aur Height same rakhein circle ke liye */
+    object-fit: cover;         /* Image stretch na ho */
+    border-radius: 50% !important; /* Perfect circle banane ke liye */
+    border: 2px solid #00e699;  /* Neon green border */
+    box-shadow: 0 0 20px rgba(0, 230, 153, 0.4); /* Neon glow effect */
+}
+/* Card Title Height Consistency */
+.cert-card .card-title {
+    min-height: 2.8rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Badge Color Customization */
+.badge-neon-purple {
+    background-color: rgba(168, 85, 247, 0.15) !important;
+    color: #c084fc !important;
+    border: 1px solid rgba(168, 85, 247, 0.4) !important;
+}
+html body.light-mode .cert-card {
+    background: #ffffff !important;
+    border-color: #e2e8f0 !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+html body.light-mode .cert-card .card-title {
+    color: #0f172a !important;
+}
+
+html body.light-mode .cert-card .card-text {
+    color: #475569 !important;
+}
+/* Hero Image Styling */
+.hero-img-container img {
+    width: 350px;              /* Apni zarurat ke mutabik set karein */
+    height: 350px;             /* Width aur Height same rakhein circle ke liye */
+    object-fit: cover;         /* Image stretch na ho */
+    border-radius: 50% !important; /* Perfect circle banane ke liye */
+    border: 2px solid #00e699;  /* Neon green border */
+    box-shadow: 0 0 20px rgba(0, 230, 153, 0.4); /* Neon glow effect */
+}
+/* =========================================================
+   21. REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
